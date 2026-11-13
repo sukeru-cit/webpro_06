@@ -23,12 +23,12 @@ app.use("/public", express.static(__dirname + "/public"));
   { id:7, code:"JE18", name:"蘇我駅", change:"内房線，外房線", passengers:31328, distance:43.0 },
 ];
 
-app.get("/keiyo2", (req, res) => {
+app.get("/keiyo3", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('keiyo2', {data: station2} );
 });
 
-app.get("/keiyo2/:number", (req, res) => {
+app.get("/keiyo3/:number", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   const number = req.params.number;
   const detail = station2[ number ];

@@ -5,17 +5,36 @@ const app = express();
 //app.set('view engine', 'ejs');
 app.use("/public", express.static(__dirname + "/public"));
 
- let game = [
-  { id:1, name:"魔法少女ノ魔女裁判", url:"https://manosaba.com/"},
- ];
+let game = [
+    {
+        id: 1,
+        name: "Minecraft",
+        genre: "Sandbox",
+        players: "1～8人",
+        url: "https://example.com",
+        description: "ゲームの説明"
+    }
+];
  
- let trpg =[
-    {id:1, system:"Coll of Cthulhu", url:"https://product.kadokawa.co.jp/cthulhu/about.html"}
- ];
+let trpg =[
+    {
+        id: 1,
+        name: "ソード・ワールド2.5",
+        genre: "ファンタジー",
+        world: "剣と魔法の世界",
+        dice: "2D6",
+        overview: "冒険者となってさまざまな依頼をこなすTRPG"
+    }
+];
 
- let dice =[
-    {id:1, name:"1d6", dice:1, faces:6}
- ]
+let dice =[
+    {
+        id: 1,
+        name: "4面ダイス",
+        faces: 4,
+        Notation: "1d4"
+    }
+]
 
 app.get("/", (req, res) => {
   res.write('Hello, World\n');

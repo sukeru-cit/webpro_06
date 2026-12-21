@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ゲーム詳細</title>
+</head>
+<body>
+    <h1><%= game.name %></h1>
+
+    <p>ジャンル：<%= game.genre %></p>
+    <p>プレイ人数：<%= game.players %></p>
+
+    <% if (game.url) { %>
+        <p>
+            公式サイト：
+            <a href="<%= game.url %>"><%= game.url %></a>
+        </p>
+    <% } %>
+
+    <% if (game.description) { %>
+        <p>説明：<%= game.description %></p>
+    <% } %>
+
+    <a href="/game">一覧に戻る</a>
+</body>
+</html>

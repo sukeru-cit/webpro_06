@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ゲーム一覧</title>
+</head>
+<body>
+    <h1>ゲーム一覧</h1>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>ゲーム名</th>
+        </tr>
+
+        <% for (let row of games) { %>
+        <tr>
+            <td><%= row.id %></td>
+            <td>
+                <a href="/game/<%= row.id %>">
+                    <%= row.name %>
+                </a>
+            </td>
+        </tr>
+        <% } %>
+    </table>
+</body>
+</html>

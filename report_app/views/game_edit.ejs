@@ -1,0 +1,14 @@
+<form action="/game/update/<%= game.id %>" method="POST">
+    <p>ゲーム名:</p>
+    <input type="text" name="name" value="<%= game.name %>" size="40" required>
+    <p>ジャンル:</p>
+    <input type="text" name="genre" value="<%= game.genre %>" size="40" required>
+    <p>プレイ人数:</p>
+    <input type="text" name="players" value="<%= game.players %>" size="40" required>
+    <p>公式サイト:</p>
+    <input type="text" name="url" value="<%= game.url %>" size="40">
+    <p>説明:</p>
+    <textarea name="description" cols="60" rows="10"><%= game.description %></textarea>
+    <br>
+    <button type="submit">更新</button>
+</form>

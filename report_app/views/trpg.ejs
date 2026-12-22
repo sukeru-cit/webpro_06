@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>TRPGシステム一覧</title>
+</head>
+<body>
+    <h1>TRPGシステム一覧</h1>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>システム名</th>
+            <th>変更・削除</th>
+        </tr>
+
+        <% for (let row of systems) { %>
+            <tr>
+                <td><%= row.id %></td>
+                <td>
+                    <a href="/trpg/<%= row.id %>">
+                        <%= row.name %>
+                    </a>
+                </td>
+                <td>
+                    <a href="/trpg/edit/<%= row.id %>">編集</a>
+                </td>
+            </tr>
+        <% } %>
+    </table>
+
+    <p>
+        <a href="/trpg/create">TRPGシステムを追加</a>
+    </p>
+</body>
+</html>

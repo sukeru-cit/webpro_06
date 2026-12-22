@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>TRPGシステム変更・削除</title>
+</head>
+<body>
+    <h1>TRPGシステム変更・削除</h1>
+
+    <form action="/trpg/update/<%= system.id %>" method="POST">
+        <p>システム名：</p>
+        <input type="text" name="name" value="<%= system.name %>" size="40" required>
+
+        <p>ジャンル：</p>
+        <input type="text" name="genre" value="<%= system.genre %>" size="40">
+
+        <p>世界観：</p>
+        <textarea name="world" cols="60" rows="10" required><%= system.world %></textarea>
+
+        <p>主な使用ダイス：</p>
+        <input type="text" name="dice" value="<%= system.dice %>" size="40" required>
+
+        <p>概要：</p>
+        <textarea name="overview" cols="60" rows="10"><%= system.overview %></textarea>
+
+        <p>
+            <button type="submit">変更</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <p>このシステムを削除する場合は，以下を押してください。</p>
+
+    <p>
+        <a href="/trpg/delete/<%= system.id %>">削除</a>
+    </p>
+
+    <p>
+        <a href="/trpg/<%= system.id %>">詳細に戻る</a>
+    </p>
+
+    <p>
+        <a href="/trpg">TRPGシステム一覧に戻る</a>
+    </p>
+</body>
+</html>

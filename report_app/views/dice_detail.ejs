@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ダイス詳細</title>
+</head>
+<body>
+    <h1>ダイス詳細</h1>
+
+    <p>ID：<%= dice.id %></p>
+    <p>ダイス名：<%= dice.name %></p>
+    <p>面数：<%= dice.faces %></p>
+    <p>ダイス表記：<%= dice.notation %></p>
+
+    <h2>ダイスを振る</h2>
+
+    <form action="/dice/<%= dice.id %>" method="POST">
+        <p>実行回数：</p>
+        <input type="number" name="count" min="1" step="1" required>
+        <button type="submit">ダイスを振る</button>
+    </form>
+
+    <% if (results !== undefined) { %>
+        <h2>実行結果</h2>
+
+        <p>出目：</p>
+        <p>
+            <% for (let result of results) { %>
+                <%= result %>
+            <% } %>
+        </p>
+
+        <p>合計値：<%= total %></p>
+    <% } %>
+
+    <p>
+        <a href="/dice">ダイス一覧に戻る</a>
+    </p>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ダイス追加</title>
+</head>
+<body>
+    <h1>ダイス追加</h1>
+
+    <form action="/dice" method="POST">
+        <p>面数：</p>
+        <input type="number" name="faces" min="1" step="1" required>
+
+        <button type="submit">追加する</button>
+    </form>
+
+    <p>
+        <a href="/dice">ダイス一覧に戻る</a>
+    </p>
+</body>
+</html>

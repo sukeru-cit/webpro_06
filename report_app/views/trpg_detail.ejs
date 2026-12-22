@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>TRPGシステム詳細</title>
+</head>
+<body>
+    <h1>TRPGシステム詳細</h1>
+
+    <p>ID：<%= system.id %></p>
+    <p>システム名：<%= system.name %></p>
+    <p>ジャンル：<%= system.genre %></p>
+    <p>世界観：<%= system.world %></p>
+    <p>主な使用ダイス：<%= system.dice %></p>
+    <p>概要：<%= system.overview %></p>
+
+    <p>
+        <a href="/trpg/edit/<%= system.id %>">変更・削除</a>
+    </p>
+
+    <p>
+        <a href="/trpg">TRPGシステム一覧に戻る</a>
+    </p>
+</body>
+</html>

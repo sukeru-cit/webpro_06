@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>TRPGシステム追加</title>
+</head>
+<body>
+    <h1>TRPGシステム追加</h1>
+
+    <form action="/trpg" method="POST">
+        <p>システム名：</p>
+        <input type="text" name="name" size="40" required>
+
+        <p>ジャンル：</p>
+        <input type="text" name="genre" size="40">
+
+        <p>世界観：</p>
+        <textarea name="world" cols="60" rows="10" required></textarea>
+
+        <p>主な使用ダイス：</p>
+        <input type="text" name="dice" size="40" required>
+
+        <p>概要：</p>
+        <textarea name="overview" cols="60" rows="10"></textarea>
+
+        <p>
+            <button type="submit">追加</button>
+        </p>
+    </form>
+
+    <p>
+        <a href="/trpg">TRPGシステム一覧に戻る</a>
+    </p>
+</body>
+</html>

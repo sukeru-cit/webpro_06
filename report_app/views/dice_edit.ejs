@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ダイス変更</title>
+</head>
+<body>
+    <h1>ダイス変更</h1>
+
+    <p>ID：<%= dice.id %></p>
+    <p>現在のダイス名：<%= dice.name %></p>
+    <p>現在のダイス表記：<%= dice.notation %></p>
+
+    <form action="/dice/update/<%= dice.id %>" method="POST">
+        <p>変更後の面数：</p>
+        <input type="number" name="faces" min="1" step="1"
+            value="<%= dice.faces %>" required>
+
+        <button type="submit">変更する</button>
+    </form>
+
+    <p>
+        <a href="/dice/delete/<%= dice.id %>">このダイスを削除する</a>
+    </p>
+
+    <p>
+        <a href="/dice/<%= dice.id %>">詳細に戻る</a>
+    </p>
+
+    <p>
+        <a href="/dice">一覧に戻る</a>
+    </p>
+</body>
+</html>
